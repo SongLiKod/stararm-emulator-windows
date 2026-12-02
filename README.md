@@ -167,7 +167,7 @@ QEMU 侧：`-chardev socket,...,host=127.0.0.1,port=<agent_port>,server=on,wait=
 详见 `build/image/README.md`；可选发布到 GitHub Release（tag `images`）与
 HuggingFace 数据集（secrets `HF_TOKEN`）。
 
-## 十二、使用声明
+## 使用声明
 
 本软件为个人兴趣爱好开发产物，仅供个人学习、娱乐、非商业性质免费使用。
 
